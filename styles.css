@@ -776,6 +776,11 @@ img { display: block; max-width: 100%; }
 .plan-desc { color: var(--fg-2); font-size: .95rem; margin-top: .3rem; }
 .plan-price { font-size: 3.4rem; font-weight: 900; line-height: 1; letter-spacing: -2px; margin: 1.6rem 0; }
 .plan-price small { font-size: 1.2rem; font-weight: 600; letter-spacing: 0; color: var(--fg-2); }
+.plan-price.has-pay { margin-bottom: .7rem; }
+.plan-price.has-pay small + small { margin-left: 4px; }
+.plan-pay { margin-bottom: 1.6rem; color: var(--fg-2); font-size: .95rem; line-height: 1.6; }
+.plan-pay strong { color: var(--fg); font-weight: 700; }
+.plan-note { margin-top: 1.6rem; text-align: center; color: var(--fg-2); font-size: .92rem; }
 .plan-list { list-style: none; flex: 1; margin-bottom: 2rem; }
 .plan-list li { position: relative; padding: .45rem 0 .45rem 1.7rem; color: var(--fg-2); font-size: .95rem; }
 .plan-list li::before { content: '✓'; position: absolute; left: 0; color: #7c3aed; font-weight: 700; }
