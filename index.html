@@ -3,6 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Segurança: só carrega código e arquivos das origens permitidas -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="description" content="Portfólio de Bruno Cicero, Desenvolvedor Web formado em Análise e Desenvolvimento de Sistemas.">
     <meta name="theme-color" content="#fbfaff">
     <title>Bruno Cicero | Desenvolvedor Web</title>
@@ -22,16 +25,7 @@
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="preload" as="image" href="profile.webp">
     <link rel="stylesheet" href="styles.css">
-    <script>
-        // Tema salvo (claro é o padrão)
-        try { if (localStorage.getItem('theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); } catch (e) {}
-        // Esconde o hero até a animação de entrada começar (evita "piscar").
-        // Se algo falhar, mostra tudo depois de 3s.
-        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-            document.documentElement.classList.add('anim');
-            setTimeout(function () { if (!window.__animReady) document.documentElement.classList.remove('anim'); }, 3000);
-        }
-    </script>
+    <script src="js/inicio.js"></script>
 </head>
 <body>
     <!-- Cursor personalizado (só aparece em desktop com mouse) -->
