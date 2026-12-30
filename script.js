@@ -209,6 +209,12 @@ function scrollAnimations() {
         });
     });
 
+    // Planos entram em cascata
+    gsap.from('.plan-card', {
+        y: 60, autoAlpha: 0, duration: 1.1, stagger: 0.15, ease: 'expo.out',
+        scrollTrigger: { trigger: '.plans-grid', start: 'top 85%', once: true }
+    });
+
     // Tags das habilidades em cascata
     gsap.utils.toArray('.skills-tags').forEach(group => {
         gsap.from(group.children, {

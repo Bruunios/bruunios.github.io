@@ -744,6 +744,63 @@ img { display: block; max-width: 100%; }
 .portfolio.is-horizontal .project-more { width: min(340px, 26vw); }
 
 /* =========================================================
+   Planos
+   ========================================================= */
+.plans-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 3.5rem; align-items: stretch; }
+.plan-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 2.2rem 2rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+}
+.plan-card { transition: border-color .4s, background-color .4s; }
+.plan-card:hover { border-color: var(--line-strong); background: var(--surface-hover); }
+.plan-card.featured, .plan-card.featured:hover { border: 2px solid #7c3aed; background: var(--surface-hover); }
+[data-theme="dark"] .plan-card.featured { border-color: var(--accent-2); }
+.plan-badge {
+    position: absolute;
+    top: 0; left: 2rem;
+    transform: translateY(-50%);
+    padding: .35rem 1rem;
+    border-radius: 50px;
+    background: #7c3aed;
+    color: #fff;
+    font-size: .78rem;
+    font-weight: 600;
+}
+.plan-card h3 { font-size: 1.4rem; font-weight: 700; letter-spacing: -.5px; }
+.plan-desc { color: var(--fg-2); font-size: .95rem; margin-top: .3rem; }
+.plan-price { font-size: 3.4rem; font-weight: 900; line-height: 1; letter-spacing: -2px; margin: 1.6rem 0; }
+.plan-price small { font-size: 1.2rem; font-weight: 600; letter-spacing: 0; color: var(--fg-2); }
+.plan-list { list-style: none; flex: 1; margin-bottom: 2rem; }
+.plan-list li { position: relative; padding: .45rem 0 .45rem 1.7rem; color: var(--fg-2); font-size: .95rem; }
+.plan-list li::before { content: '✓'; position: absolute; left: 0; color: #7c3aed; font-weight: 700; }
+[data-theme="dark"] .plan-list li::before { color: var(--accent-2); }
+.plan-care {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-top: 2rem;
+    padding: 1.8rem 2rem;
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-line);
+    border-radius: 24px;
+}
+.plan-care h3 { font-size: 1.25rem; font-weight: 700; letter-spacing: -.5px; }
+.plan-care p { color: var(--fg-2); }
+.plan-care .plan-price { margin: 0; font-size: 2.6rem; color: var(--fg); white-space: nowrap; }
+@media (max-width: 992px) {
+    .plan-care { max-width: 520px; margin-left: auto; margin-right: auto; }
+}
+@media (max-width: 480px) { .plan-care { flex-direction: column; align-items: flex-start; gap: 1rem; } }
+@media (max-width: 992px) { .plans-grid { grid-template-columns: 1fr; max-width: 520px; margin-left: auto; margin-right: auto; } }
+
+/* =========================================================
    Contato / Footer
    ========================================================= */
 .contact { text-align: center; padding-bottom: 100px; }
